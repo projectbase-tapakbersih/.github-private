@@ -9,6 +9,17 @@
 Platform ini bertujuan untuk memberikan kemudahan akses layanan perawatan sepatu melalui sistem pemesanan online, memperluas jangkauan pasar digital, meningkatkan efisiensi operasional, dan memberikan pengalaman customer yang transparan melalui status tracking real-time.
 
 ---
+DoD Checklist Daily Use
+Untuk setiap task dalam Sprint Backlog:
+[ ] Code complete dan committed ke repository
+[ ] Peer review done (min 1 approval)
+[ ] Unit tests written dan passing
+[ ] Integration tests passing (jika applicable)
+[ ] Manual testing selesai tanpa critical bugs
+[ ] Documentation updated
+[ ] Acceptance criteria met dan verified oleh PO
+[ ] Deployed ke staging environment
+[ ] Demo-ready untuk Sprint Review
 
 ## 🧩 Fitur Utama
 
@@ -137,18 +148,18 @@ Platform ini bertujuan untuk memberikan kemudahan akses layanan perawatan sepatu
 
 ## 📅 Timeline Implementasi
 
-### **Phase 1 (Minggu 1-4): Core Development**
+### **Sprint 1 (Minggu 10-11): Core Development**
 - Setup infrastruktur dan database
 - Development landing page dan katalog
 - Development sistem pemesanan dan pembayaran
 - Integrasi payment gateway
 
-### **Phase 2 (Minggu 5-6): Notification & Tracking**
+### **Sprint 2 (Minggu 12-13): Notification & Tracking**
 - Integrasi WhatsApp Business API
 - Development status tracking system
 - Admin dashboard basic
 
-### **Phase 3 (Minggu 7-8): Testing & Launch**
+### **Sprint 3 (Minggu 14-15): Testing & Launch**
 - User acceptance testing
 - Production deployment
 - Training admin dan customer service
@@ -178,8 +189,6 @@ Platform ini bertujuan untuk memberikan kemudahan akses layanan perawatan sepatu
 - Fitur loyalty program excluded untuk MVP
 - Multi-language support excluded untuk phase 1
 - Integrasi dengan kurir third-party untuk future enhancement
-
----
 
 ## 📖 Glosarium
 
