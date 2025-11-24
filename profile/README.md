@@ -8,18 +8,18 @@
 
 Platform ini bertujuan untuk memberikan kemudahan akses layanan perawatan sepatu melalui sistem pemesanan online, memperluas jangkauan pasar digital, meningkatkan efisiensi operasional, dan memberikan pengalaman customer yang transparan melalui status tracking real-time.
 
----
-DoD Checklist Daily Use
+
+**DoD Checklist Daily Use**
 Untuk setiap task dalam Sprint Backlog:
-[ ] Code complete dan committed ke repository
-[ ] Peer review done (min 1 approval)
-[ ] Unit tests written dan passing
-[ ] Integration tests passing (jika applicable)
-[ ] Manual testing selesai tanpa critical bugs
-[ ] Documentation updated
-[ ] Acceptance criteria met dan verified oleh PO
-[ ] Deployed ke staging environment
-[ ] Demo-ready untuk Sprint Review
+- [ ] Code complete dan committed ke repository
+- [ ] Peer review done (min 1 approval)
+- [ ] Unit tests written dan passing
+- [ ] Integration tests passing (jika applicable)
+- [ ] Manual testing selesai tanpa critical bugs
+- [ ] Documentation updated
+- [ ] Acceptance criteria met dan verified oleh PO
+- [ ] Deployed ke staging environment
+- [ ] Demo-ready untuk Sprint Review
 
 ## 🧩 Fitur Utama
 
